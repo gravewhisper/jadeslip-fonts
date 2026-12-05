@@ -1,0 +1,554 @@
+{
+ "release": "fonts-v1",
+ "repo": "gravewhisper/jadeslip-fonts",
+ "url_pattern": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/<font-id>--<file>",
+ "note": "Every font file is the creator’s own file, byte for byte. Each folder holds its licence.",
+ "fonts": {
+  "charis-sil": {
+   "name": "Charis",
+   "version": "SIL Charis 7.000",
+   "licence": {
+    "file": "charis-sil/LICENSE-charis-sil.txt",
+    "source": "https://github.com/silnrsi/font-charis/releases/download/v7.000/Charis-7.000.zip → Charis-7.000/OFL.txt",
+    "sha256": "07b1a63504f43e26b07a8017cd5803da86badb1bc1432470869ec48ad76958ee",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/charis-sil--LICENSE-charis-sil.txt"
+   },
+   "files": [
+    {
+     "file": "charis-sil/Charis-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/silnrsi/font-charis/releases/download/v7.000/Charis-7.000.zip → Charis-7.000/web/Charis-Regular.woff2",
+     "bytes": 312490,
+     "sha256": "3c8db45ec0290a8b05250d221c2d42d85f34bcc5a149fcc646ca907edfc1048f",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/charis-sil--Charis-Regular.woff2"
+    },
+    {
+     "file": "charis-sil/Charis-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/silnrsi/font-charis/releases/download/v7.000/Charis-7.000.zip → Charis-7.000/web/Charis-Italic.woff2",
+     "bytes": 331898,
+     "sha256": "81bcb8a8e54413e22b59565d5e82bd6bb8227dbabf321ca0ac15ebaed2964893",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/charis-sil--Charis-Italic.woff2"
+    },
+    {
+     "file": "charis-sil/Charis-Bold.woff2",
+     "weight": 700,
+     "style": "normal",
+     "source": "https://github.com/silnrsi/font-charis/releases/download/v7.000/Charis-7.000.zip → Charis-7.000/web/Charis-Bold.woff2",
+     "bytes": 316850,
+     "sha256": "8a7151f0308d399f5d5d78fb09570acc858bfc675779c469735b602b13d05b7f",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/charis-sil--Charis-Bold.woff2"
+    }
+   ],
+   "bytes": 961238
+  },
+  "vollkorn": {
+   "name": "Vollkorn",
+   "version": "Vollkorn 5.x, repo commit 38ab7a8",
+   "licence": {
+    "file": "vollkorn/LICENSE-vollkorn.txt",
+    "source": "https://github.com/FAlthausen/Vollkorn-Typeface/blob/38ab7a896bd6b163ac7f834ec696d6c68e5dedd6/OFL.txt",
+    "sha256": "53f9c99fa3d47f7d632a42ee7bab4a834a60a744f6026d676c3a223cef2b2ef3",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/vollkorn--LICENSE-vollkorn.txt"
+   },
+   "files": [
+    {
+     "file": "vollkorn/Vollkorn-wght.ttf",
+     "weight": "100 900",
+     "style": "normal",
+     "source": "https://github.com/FAlthausen/Vollkorn-Typeface/blob/38ab7a896bd6b163ac7f834ec696d6c68e5dedd6/fonts/variable/Vollkorn[wght].ttf",
+     "bytes": 577864,
+     "sha256": "d4d26fd39d2d41c7079d12bc06081e8262d0ed03bac16ff9083481f44faf92fa",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/vollkorn--Vollkorn-wght.ttf"
+    },
+    {
+     "file": "vollkorn/Vollkorn-Italic-wght.ttf",
+     "weight": "100 900",
+     "style": "italic",
+     "source": "https://github.com/FAlthausen/Vollkorn-Typeface/blob/38ab7a896bd6b163ac7f834ec696d6c68e5dedd6/fonts/variable/Vollkorn-Italic[wght].ttf",
+     "bytes": 441264,
+     "sha256": "2ba5fc8c143d65a30c6e2efee2a9938bd9baeb870af8c231281b8172752127af",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/vollkorn--Vollkorn-Italic-wght.ttf"
+    }
+   ],
+   "bytes": 1019128
+  },
+  "eb-garamond": {
+   "name": "EB Garamond",
+   "version": "EB Garamond 1.x, repo commit 106a4a6",
+   "licence": {
+    "file": "eb-garamond/LICENSE-eb-garamond.txt",
+    "source": "https://github.com/octaviopardo/EBGaramond12/blob/106a4a6d377987459ae5e68673a4570f13b957fb/OFL.txt",
+    "sha256": "058611bd968817d532cedeab6acaa055e882d365a88523df00e7917ad7a0f704",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/eb-garamond--LICENSE-eb-garamond.txt"
+   },
+   "files": [
+    {
+     "file": "eb-garamond/EBGaramond-wght.woff2",
+     "weight": "100 900",
+     "style": "normal",
+     "source": "https://github.com/octaviopardo/EBGaramond12/blob/106a4a6d377987459ae5e68673a4570f13b957fb/fonts/webfonts/EBGaramond[wght].woff2",
+     "bytes": 296648,
+     "sha256": "7667eac47b012e7f92c14e2ec8b41d3b850e1e8d49e0db45f7417517866fb78a",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/eb-garamond--EBGaramond-wght.woff2"
+    },
+    {
+     "file": "eb-garamond/EBGaramond-Italic-wght.woff2",
+     "weight": "100 900",
+     "style": "italic",
+     "source": "https://github.com/octaviopardo/EBGaramond12/blob/106a4a6d377987459ae5e68673a4570f13b957fb/fonts/webfonts/EBGaramond-Italic[wght].woff2",
+     "bytes": 286476,
+     "sha256": "1a980db8b87916a047a8dc7a71dce9af787eed141a55bb229146ad5fc8b8c223",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/eb-garamond--EBGaramond-Italic-wght.woff2"
+    }
+   ],
+   "bytes": 583124
+  },
+  "libre-baskerville": {
+   "name": "Libre Baskerville",
+   "version": "Libre Baskerville 2.x, repo commit 9852edf",
+   "licence": {
+    "file": "libre-baskerville/LICENSE-libre-baskerville.txt",
+    "source": "https://github.com/impallari/Libre-Baskerville/blob/9852edf75ece3af500a5ec61245f94788c3d4633/OFL.txt",
+    "sha256": "28f6979946897ff9d8771ce4949e6c51fbfee99c29f31a93ffa575171ac37622",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/libre-baskerville--LICENSE-libre-baskerville.txt"
+   },
+   "files": [
+    {
+     "file": "libre-baskerville/LibreBaskerville-wght.woff2",
+     "weight": "100 900",
+     "style": "normal",
+     "source": "https://github.com/impallari/Libre-Baskerville/blob/9852edf75ece3af500a5ec61245f94788c3d4633/fonts/webfonts/LibreBaskerville[wght].woff2",
+     "bytes": 63980,
+     "sha256": "bc57d896e20ed1d158872322f6afa6ef5667797866fb9e1e4d3c4639242086b7",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/libre-baskerville--LibreBaskerville-wght.woff2"
+    },
+    {
+     "file": "libre-baskerville/LibreBaskerville-Italic-wght.woff2",
+     "weight": "100 900",
+     "style": "italic",
+     "source": "https://github.com/impallari/Libre-Baskerville/blob/9852edf75ece3af500a5ec61245f94788c3d4633/fonts/webfonts/LibreBaskerville-Italic[wght].woff2",
+     "bytes": 61652,
+     "sha256": "8b86431bb269a5b2f32c1d8987bcbb2848fcf77f93ccd806a502f6f2f7499afd",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/libre-baskerville--LibreBaskerville-Italic-wght.woff2"
+    }
+   ],
+   "bytes": 125632
+  },
+  "source-serif-4": {
+   "name": "Source Serif 4",
+   "version": "Source Serif 4.005, tag 4.005R",
+   "licence": {
+    "file": "source-serif-4/LICENSE-source-serif-4.txt",
+    "source": "https://github.com/adobe-fonts/source-serif/blob/2823e993c53fca27c5c8749f529b56a5a7c77b6b/LICENSE.md",
+    "sha256": "75784a295293a8992f5a8d99210566e0064a012e6dab6731305e3787f15896c7",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-serif-4--LICENSE-source-serif-4.txt"
+   },
+   "files": [
+    {
+     "file": "source-serif-4/SourceSerif4-Regular.ttf.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/adobe-fonts/source-serif/blob/2823e993c53fca27c5c8749f529b56a5a7c77b6b/WOFF2/TTF/SourceSerif4-Regular.ttf.woff2",
+     "bytes": 76260,
+     "sha256": "6b053e98f0838afe81f3e784727be4583a7c13bb42f198dc5202ecffee0aaee0",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-serif-4--SourceSerif4-Regular.ttf.woff2"
+    },
+    {
+     "file": "source-serif-4/SourceSerif4-It.ttf.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/adobe-fonts/source-serif/blob/2823e993c53fca27c5c8749f529b56a5a7c77b6b/WOFF2/TTF/SourceSerif4-It.ttf.woff2",
+     "bytes": 59716,
+     "sha256": "ca3b17ed1e3e668ffd9e03385cfd46e1b095df783de53710d25d41241496026b",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-serif-4--SourceSerif4-It.ttf.woff2"
+    },
+    {
+     "file": "source-serif-4/SourceSerif4-Semibold.ttf.woff2",
+     "weight": 600,
+     "style": "normal",
+     "source": "https://github.com/adobe-fonts/source-serif/blob/2823e993c53fca27c5c8749f529b56a5a7c77b6b/WOFF2/TTF/SourceSerif4-Semibold.ttf.woff2",
+     "bytes": 80732,
+     "sha256": "457a13ac92e977d82e376038a2daac7fdb5433610910bf5787bdf6c1c3781865",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-serif-4--SourceSerif4-Semibold.ttf.woff2"
+    }
+   ],
+   "bytes": 216708
+  },
+  "merriweather": {
+   "name": "Merriweather",
+   "version": "Merriweather 4.009, tag 4.009",
+   "licence": {
+    "file": "merriweather/LICENSE-merriweather.txt",
+    "source": "https://github.com/EbenSorkin/Merriweather4/blob/e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf/OFL.txt",
+    "sha256": "715bd349bfa6116f99e351e1548321dcfa25b91df65502d22ca8d624557697d2",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/merriweather--LICENSE-merriweather.txt"
+   },
+   "files": [
+    {
+     "file": "merriweather/Merriweather-opsz-wdth-wght.ttf",
+     "weight": "300 900",
+     "style": "normal",
+     "source": "https://github.com/EbenSorkin/Merriweather4/blob/e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf/fonts/variable/Merriweather[opsz,wdth,wght].ttf",
+     "bytes": 4627564,
+     "sha256": "06968416f1c8cb420812e3623ee466a69956d189bef41c3252ab14b7d0e63d74",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/merriweather--Merriweather-opsz-wdth-wght.ttf"
+    },
+    {
+     "file": "merriweather/Merriweather-Italic-opsz-wdth-wght.ttf",
+     "weight": "300 900",
+     "style": "italic",
+     "source": "https://github.com/EbenSorkin/Merriweather4/blob/e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf/fonts/variable/Merriweather-Italic[opsz,wdth,wght].ttf",
+     "bytes": 4592476,
+     "sha256": "9bade7f3ce1572fb29982014123624e55b144a8f7841d19f5fc3599dd82b6cb5",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/merriweather--Merriweather-Italic-opsz-wdth-wght.ttf"
+    }
+   ],
+   "bytes": 9220040
+  },
+  "lora": {
+   "name": "Lora",
+   "version": "Lora 3.021, tag v3.021",
+   "licence": {
+    "file": "lora/LICENSE-lora.txt",
+    "source": "https://github.com/cyrealtype/Lora-Cyrillic/blob/0caf2e6389163dd49e5f973d7ed8bf42e60d83a2/OFL.txt",
+    "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lora--LICENSE-lora.txt"
+   },
+   "files": [
+    {
+     "file": "lora/Lora-wght.woff2",
+     "weight": "400 700",
+     "style": "normal",
+     "source": "https://github.com/cyrealtype/Lora-Cyrillic/blob/0caf2e6389163dd49e5f973d7ed8bf42e60d83a2/fonts/webfonts/Lora[wght].woff2",
+     "bytes": 84272,
+     "sha256": "e4359fb64060d178a1a2d14e56e6dcba97a79361328e0492b67891e7a454e1e3",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lora--Lora-wght.woff2"
+    },
+    {
+     "file": "lora/Lora-Italic-wght.woff2",
+     "weight": "400 700",
+     "style": "italic",
+     "source": "https://github.com/cyrealtype/Lora-Cyrillic/blob/0caf2e6389163dd49e5f973d7ed8bf42e60d83a2/fonts/webfonts/Lora-Italic[wght].woff2",
+     "bytes": 92248,
+     "sha256": "5b9c73c0ee6be6d1bc32f866cd69f71b9d37604d9b0277938b2cdb26f1f87190",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lora--Lora-Italic-wght.woff2"
+    }
+   ],
+   "bytes": 176520
+  },
+  "open-sans": {
+   "name": "Open Sans",
+   "version": "Open Sans 3.x, repo commit 6cbc400",
+   "licence": {
+    "file": "open-sans/LICENSE-open-sans.txt",
+    "source": "https://github.com/googlefonts/opensans/blob/6cbc400d4855abee59d85c4ed871d510399bce7b/OFL.txt",
+    "sha256": "01cd5ffb3a528c219a86e49a814c6c53bd8a69b9a3c305dd237074ba1c811af7",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/open-sans--LICENSE-open-sans.txt"
+   },
+   "files": [
+    {
+     "file": "open-sans/OpenSans-wdth-wght.ttf",
+     "weight": "300 800",
+     "style": "normal",
+     "source": "https://github.com/googlefonts/opensans/blob/6cbc400d4855abee59d85c4ed871d510399bce7b/fonts/variable/OpenSans[wdth,wght].ttf",
+     "bytes": 532636,
+     "sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/open-sans--OpenSans-wdth-wght.ttf"
+    },
+    {
+     "file": "open-sans/OpenSans-Italic-wdth-wght.ttf",
+     "weight": "300 800",
+     "style": "italic",
+     "source": "https://github.com/googlefonts/opensans/blob/6cbc400d4855abee59d85c4ed871d510399bce7b/fonts/variable/OpenSans-Italic[wdth,wght].ttf",
+     "bytes": 583992,
+     "sha256": "fe269381e992f32e135801740998544d6235061e37c93ec067ad2be3edd5b17b",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/open-sans--OpenSans-Italic-wdth-wght.ttf"
+    }
+   ],
+   "bytes": 1116628
+  },
+  "inter": {
+   "name": "Inter",
+   "version": "Inter 4.1, release v4.1",
+   "licence": {
+    "file": "inter/LICENSE-inter.txt",
+    "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip → LICENSE.txt",
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/inter--LICENSE-inter.txt"
+   },
+   "files": [
+    {
+     "file": "inter/Inter-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip → web/Inter-Regular.woff2",
+     "bytes": 111268,
+     "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/inter--Inter-Regular.woff2"
+    },
+    {
+     "file": "inter/Inter-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip → web/Inter-Italic.woff2",
+     "bytes": 117700,
+     "sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/inter--Inter-Italic.woff2"
+    },
+    {
+     "file": "inter/Inter-SemiBold.woff2",
+     "weight": 600,
+     "style": "normal",
+     "source": "https://github.com/rsms/inter/releases/download/v4.1/Inter-4.1.zip → web/Inter-SemiBold.woff2",
+     "bytes": 114812,
+     "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/inter--Inter-SemiBold.woff2"
+    }
+   ],
+   "bytes": 343780
+  },
+  "lato": {
+   "name": "Lato",
+   "version": "Lato 2.015 (latofonts.com)",
+   "licence": {
+    "file": "lato/LICENSE-lato.txt",
+    "source": "https://www.latofonts.com/files/Lato2OFL.zip → Lato2OFL/OFL.txt",
+    "sha256": "bac163b7ef3044511d80804165ff7ca3df6677da83ed32f21fa6c17041d6fa28",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lato--LICENSE-lato.txt"
+   },
+   "files": [
+    {
+     "file": "lato/Lato-Regular.ttf",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://www.latofonts.com/files/Lato2OFL.zip → Lato2OFL/Lato-Regular.ttf",
+     "bytes": 657212,
+     "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lato--Lato-Regular.ttf"
+    },
+    {
+     "file": "lato/Lato-Italic.ttf",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://www.latofonts.com/files/Lato2OFL.zip → Lato2OFL/Lato-Italic.ttf",
+     "bytes": 723544,
+     "sha256": "8c863f833b12bc8486671d26e3a58b13b0f9eaff1d6b10398e7c107a9b7ee05a",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lato--Lato-Italic.ttf"
+    },
+    {
+     "file": "lato/Lato-Bold.ttf",
+     "weight": 700,
+     "style": "normal",
+     "source": "https://www.latofonts.com/files/Lato2OFL.zip → Lato2OFL/Lato-Bold.ttf",
+     "bytes": 657188,
+     "sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/lato--Lato-Bold.ttf"
+    }
+   ],
+   "bytes": 2037944
+  },
+  "montserrat": {
+   "name": "Montserrat",
+   "version": "Montserrat 9.000, tag v9.000",
+   "licence": {
+    "file": "montserrat/LICENSE-montserrat.txt",
+    "source": "https://github.com/JulietaUla/Montserrat/blob/f1f4e9b630b6ac52f1c55c572b29d2a5c3535139/OFL.txt",
+    "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/montserrat--LICENSE-montserrat.txt"
+   },
+   "files": [
+    {
+     "file": "montserrat/Montserrat-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/JulietaUla/Montserrat/blob/f1f4e9b630b6ac52f1c55c572b29d2a5c3535139/fonts/webfonts/Montserrat-Regular.woff2",
+     "bytes": 126480,
+     "sha256": "c29ce5d42d05935a704cd522ea33ea048535d651ab7043c71284a56c41d9a70b",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/montserrat--Montserrat-Regular.woff2"
+    },
+    {
+     "file": "montserrat/Montserrat-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/JulietaUla/Montserrat/blob/f1f4e9b630b6ac52f1c55c572b29d2a5c3535139/fonts/webfonts/Montserrat-Italic.woff2",
+     "bytes": 133024,
+     "sha256": "5225b4456d142b5880ef83d9ad55127bbc61181a7708713bb598af6fee3a9937",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/montserrat--Montserrat-Italic.woff2"
+    },
+    {
+     "file": "montserrat/Montserrat-SemiBold.woff2",
+     "weight": 600,
+     "style": "normal",
+     "source": "https://github.com/JulietaUla/Montserrat/blob/f1f4e9b630b6ac52f1c55c572b29d2a5c3535139/fonts/webfonts/Montserrat-SemiBold.woff2",
+     "bytes": 128620,
+     "sha256": "4f2eeb83a291a49aad7ae08dab2bdf8fd7bc66097b1bdd4bb6337da9e9efc2d8",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/montserrat--Montserrat-SemiBold.woff2"
+    }
+   ],
+   "bytes": 388124
+  },
+  "source-sans-3": {
+   "name": "Source Sans 3",
+   "version": "Source Sans 3.052, tag 3.052R",
+   "licence": {
+    "file": "source-sans-3/LICENSE-source-sans-3.txt",
+    "source": "https://github.com/adobe-fonts/source-sans/blob/ed1808970eb3c7301c9a523bee26473ba0bb62fa/LICENSE.md",
+    "sha256": "89ad2c4f66dd29127527493e729c31e731f111cf10faf5774c3db9275ed0c22c",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-sans-3--LICENSE-source-sans-3.txt"
+   },
+   "files": [
+    {
+     "file": "source-sans-3/SourceSans3-Regular.ttf.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/adobe-fonts/source-sans/blob/ed1808970eb3c7301c9a523bee26473ba0bb62fa/WOFF2/TTF/SourceSans3-Regular.ttf.woff2",
+     "bytes": 109632,
+     "sha256": "53492fb3a0def77354f166a55d09b63a10855e91c206c7620a81cf56e97f8ec3",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-sans-3--SourceSans3-Regular.ttf.woff2"
+    },
+    {
+     "file": "source-sans-3/SourceSans3-It.ttf.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/adobe-fonts/source-sans/blob/ed1808970eb3c7301c9a523bee26473ba0bb62fa/WOFF2/TTF/SourceSans3-It.ttf.woff2",
+     "bytes": 86452,
+     "sha256": "4d80b3b801f4c457f1b4adbd3911d8501338e6d282141663770c38d3a2e97859",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-sans-3--SourceSans3-It.ttf.woff2"
+    },
+    {
+     "file": "source-sans-3/SourceSans3-Semibold.ttf.woff2",
+     "weight": 600,
+     "style": "normal",
+     "source": "https://github.com/adobe-fonts/source-sans/blob/ed1808970eb3c7301c9a523bee26473ba0bb62fa/WOFF2/TTF/SourceSans3-Semibold.ttf.woff2",
+     "bytes": 108900,
+     "sha256": "47b9b661b9f395fe7f0d0e119637fba5c8dad97bde3df60066fd24229c0792f4",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/source-sans-3--SourceSans3-Semibold.ttf.woff2"
+    }
+   ],
+   "bytes": 304984
+  },
+  "ibm-plex-mono": {
+   "name": "IBM Plex Mono",
+   "version": "IBM Plex Mono 2.5.0, release @ibm/plex-mono@2.5.0",
+   "licence": {
+    "file": "ibm-plex-mono/LICENSE-ibm-plex-mono.txt",
+    "source": "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-mono%402.5.0/ibm-plex-mono.zip → ibm-plex-mono/LICENSE.txt",
+    "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/ibm-plex-mono--LICENSE-ibm-plex-mono.txt"
+   },
+   "files": [
+    {
+     "file": "ibm-plex-mono/IBMPlexMono-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-mono%402.5.0/ibm-plex-mono.zip → ibm-plex-mono/fonts/complete/woff2/IBMPlexMono-Regular.woff2",
+     "bytes": 49248,
+     "sha256": "ba204497f16b6d334cee9d1e963a831b73e3a56e1d6300a8489d18df7214b350",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/ibm-plex-mono--IBMPlexMono-Regular.woff2"
+    },
+    {
+     "file": "ibm-plex-mono/IBMPlexMono-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-mono%402.5.0/ibm-plex-mono.zip → ibm-plex-mono/fonts/complete/woff2/IBMPlexMono-Italic.woff2",
+     "bytes": 53408,
+     "sha256": "2024bf2b08027dcd6d09091385756e327744bbe26b782c411381dffc40ffc622",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/ibm-plex-mono--IBMPlexMono-Italic.woff2"
+    },
+    {
+     "file": "ibm-plex-mono/IBMPlexMono-SemiBold.woff2",
+     "weight": 600,
+     "style": "normal",
+     "source": "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-mono%402.5.0/ibm-plex-mono.zip → ibm-plex-mono/fonts/complete/woff2/IBMPlexMono-SemiBold.woff2",
+     "bytes": 50600,
+     "sha256": "6a825b4824c01cbb401e829e5a066a1818411bcb3538b5a5792c5ca9b82343c3",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/ibm-plex-mono--IBMPlexMono-SemiBold.woff2"
+    }
+   ],
+   "bytes": 153256
+  },
+  "andika": {
+   "name": "Andika",
+   "version": "SIL Andika 7.000",
+   "licence": {
+    "file": "andika/LICENSE-andika.txt",
+    "source": "https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip → Andika-7.000/OFL.txt",
+    "sha256": "fd0f044f061aa463fa1675a71fa0c229a067e2062c321c89e5f20965883f23b2",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/andika--LICENSE-andika.txt"
+   },
+   "files": [
+    {
+     "file": "andika/Andika-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip → Andika-7.000/web/Andika-Regular.woff2",
+     "bytes": 295740,
+     "sha256": "bd46cba17fb1ee30023f88376810cee1787c918d34933e0d761485375e2c1bcb",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/andika--Andika-Regular.woff2"
+    },
+    {
+     "file": "andika/Andika-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip → Andika-7.000/web/Andika-Italic.woff2",
+     "bytes": 310588,
+     "sha256": "c9ddf781aeacfce4134a0f19b243c77ba8c9b336e8480daca88aac9596526232",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/andika--Andika-Italic.woff2"
+    },
+    {
+     "file": "andika/Andika-Bold.woff2",
+     "weight": 700,
+     "style": "normal",
+     "source": "https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip → Andika-7.000/web/Andika-Bold.woff2",
+     "bytes": 299540,
+     "sha256": "d42a45070e8e85ed4122a56c826fd3e894ba5ea205fcda6c6bcd000efabff208",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/andika--Andika-Bold.woff2"
+    }
+   ],
+   "bytes": 905868
+  },
+  "opendyslexic": {
+   "name": "OpenDyslexic",
+   "version": "OpenDyslexic, repo commit 1824da5",
+   "licence": {
+    "file": "opendyslexic/LICENSE-opendyslexic.txt",
+    "source": "https://github.com/antijingoist/opendyslexic/blob/1824da5c0e41dc3e13ffc7f3a636dcaf695d61b7/OFL.txt",
+    "sha256": "caafcccfb70fc72458fcbda812ec8f0a06cb300cbabb87eabbb30b946124394b",
+    "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/opendyslexic--LICENSE-opendyslexic.txt"
+   },
+   "files": [
+    {
+     "file": "opendyslexic/OpenDyslexic-Regular.woff2",
+     "weight": 400,
+     "style": "normal",
+     "source": "https://github.com/antijingoist/opendyslexic/blob/1824da5c0e41dc3e13ffc7f3a636dcaf695d61b7/compiled/OpenDyslexic-Regular.woff2",
+     "bytes": 103336,
+     "sha256": "0441bc21071e42db57c217f93fbc48d3b55a2987c02814c94dc93621c42e8695",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/opendyslexic--OpenDyslexic-Regular.woff2"
+    },
+    {
+     "file": "opendyslexic/OpenDyslexic-Italic.woff2",
+     "weight": 400,
+     "style": "italic",
+     "source": "https://github.com/antijingoist/opendyslexic/blob/1824da5c0e41dc3e13ffc7f3a636dcaf695d61b7/compiled/OpenDyslexic-Italic.woff2",
+     "bytes": 107968,
+     "sha256": "b18685dcb99b4ba903549d215c0ae2ab39a5087097614fd4100ae6d387332b47",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/opendyslexic--OpenDyslexic-Italic.woff2"
+    },
+    {
+     "file": "opendyslexic/OpenDyslexic-Bold.woff2",
+     "weight": 700,
+     "style": "normal",
+     "source": "https://github.com/antijingoist/opendyslexic/blob/1824da5c0e41dc3e13ffc7f3a636dcaf695d61b7/compiled/OpenDyslexic-Bold.woff2",
+     "bytes": 108068,
+     "sha256": "b534a0b84ef3cca941ebdb506ce3f4e0010aa4ef881271bac8b6959dbf694fbf",
+     "url": "https://github.com/gravewhisper/jadeslip-fonts/releases/download/fonts-v1/opendyslexic--OpenDyslexic-Bold.woff2"
+    }
+   ],
+   "bytes": 319372
+  }
+ }
+}
